@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<bom xmlns="http://cyclonedx.org/schema/bom/1.5" version="1" serialNumber="urn:uuid:e690cb8f-3107-4b2b-b77d-43d6e1c4361a">
+<bom xmlns="http://cyclonedx.org/schema/bom/1.5" version="1" serialNumber="urn:uuid:b34730e3-a689-4416-9591-3ca87fc243a0">
   <metadata>
-    <timestamp><![CDATA[2026-11-23T09:59:33Z]]></timestamp>
+    <timestamp><![CDATA[2026-11-30T10:47:55Z]]></timestamp>
     <tools>
       <tool>
         <name><![CDATA[composer]]></name>
-        <version><![CDATA[2.11.2]]></version>
+        <version><![CDATA[2.11.3]]></version>
       </tool>
       <tool>
         <vendor><![CDATA[cyclonedx]]></vendor>
@@ -47,8 +47,8 @@
         </reference>
       </externalReferences>
       <properties>
-        <property name="cdx:composer:package:distReference"><![CDATA[cc93c9b8ef1a2613ea33537282d9e35e18f9b6d7]]></property>
-        <property name="cdx:composer:package:sourceReference"><![CDATA[cc93c9b8ef1a2613ea33537282d9e35e18f9b6d7]]></property>
+        <property name="cdx:composer:package:distReference"><![CDATA[1631f773e47927010b2de3d14bb855e7f8aa22e2]]></property>
+        <property name="cdx:composer:package:sourceReference"><![CDATA[1631f773e47927010b2de3d14bb855e7f8aa22e2]]></property>
         <property name="cdx:composer:package:type"><![CDATA[library]]></property>
       </properties>
     </component>
@@ -214,26 +214,26 @@
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
     </component>
-    <component type="library" bom-ref="composer/xdebug-handler-3.0.5.0">
+    <component type="library" bom-ref="composer/xdebug-handler-3.1.0.0">
       <author><![CDATA[John Stevenson]]></author>
       <group><![CDATA[composer]]></group>
       <name><![CDATA[xdebug-handler]]></name>
-      <version><![CDATA[3.0.5]]></version>
+      <version><![CDATA[3.1.0]]></version>
       <description><![CDATA[Restarts a process without Xdebug.]]></description>
       <licenses>
         <license>
           <id><![CDATA[MIT]]></id>
         </license>
       </licenses>
-      <purl><![CDATA[pkg:composer/composer/xdebug-handler@3.0.5]]></purl>
+      <purl><![CDATA[pkg:composer/composer/xdebug-handler@3.1.0]]></purl>
       <externalReferences>
         <reference type="distribution">
-          <url><![CDATA[https://api.github.com/repos/composer/xdebug-handler/zipball/6c1925561632e83d60a44492e0b344cf48ab85ef]]></url>
-          <comment><![CDATA[dist reference: 6c1925561632e83d60a44492e0b344cf48ab85ef]]></comment>
+          <url><![CDATA[https://api.github.com/repos/composer/xdebug-handler/zipball/9ade436e94b5a869a88b8306d993c25538d3b478]]></url>
+          <comment><![CDATA[dist reference: 9ade436e94b5a869a88b8306d993c25538d3b478]]></comment>
         </reference>
         <reference type="vcs">
           <url><![CDATA[https://github.com/composer/xdebug-handler.git]]></url>
-          <comment><![CDATA[source reference: 6c1925561632e83d60a44492e0b344cf48ab85ef]]></comment>
+          <comment><![CDATA[source reference: 9ade436e94b5a869a88b8306d993c25538d3b478]]></comment>
         </reference>
         <reference type="chat">
           <url><![CDATA[ircs://irc.libera.chat:6697/composer]]></url>
@@ -244,13 +244,13 @@
           <comment><![CDATA[as detected from Composer manifest 'support.issues']]></comment>
         </reference>
         <reference type="vcs">
-          <url><![CDATA[https://github.com/composer/xdebug-handler/tree/3.0.5]]></url>
+          <url><![CDATA[https://github.com/composer/xdebug-handler/tree/3.1.0]]></url>
           <comment><![CDATA[as detected from Composer manifest 'support.source']]></comment>
         </reference>
       </externalReferences>
       <properties>
-        <property name="cdx:composer:package:distReference"><![CDATA[6c1925561632e83d60a44492e0b344cf48ab85ef]]></property>
-        <property name="cdx:composer:package:sourceReference"><![CDATA[6c1925561632e83d60a44492e0b344cf48ab85ef]]></property>
+        <property name="cdx:composer:package:distReference"><![CDATA[9ade436e94b5a869a88b8306d993c25538d3b478]]></property>
+        <property name="cdx:composer:package:sourceReference"><![CDATA[9ade436e94b5a869a88b8306d993c25538d3b478]]></property>
         <property name="cdx:composer:package:type"><![CDATA[library]]></property>
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
@@ -295,26 +295,26 @@
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
     </component>
-    <component type="library" bom-ref="ergebnis/agent-detector-2.1.0.0">
+    <component type="library" bom-ref="ergebnis/agent-detector-2.2.0.0">
       <author><![CDATA[Andreas Möller]]></author>
       <group><![CDATA[ergebnis]]></group>
       <name><![CDATA[agent-detector]]></name>
-      <version><![CDATA[2.1.0]]></version>
+      <version><![CDATA[2.2.0]]></version>
       <description><![CDATA[Provides a detector for detecting the presence of an agent.]]></description>
       <licenses>
         <license>
           <id><![CDATA[MIT]]></id>
         </license>
       </licenses>
-      <purl><![CDATA[pkg:composer/ergebnis/agent-detector@2.1.0]]></purl>
+      <purl><![CDATA[pkg:composer/ergebnis/agent-detector@2.2.0]]></purl>
       <externalReferences>
         <reference type="distribution">
-          <url><![CDATA[https://api.github.com/repos/ergebnis/agent-detector/zipball/ae2169d42024c6009abd0bb0aec5cf46c902fb1d]]></url>
-          <comment><![CDATA[dist reference: ae2169d42024c6009abd0bb0aec5cf46c902fb1d]]></comment>
+          <url><![CDATA[https://api.github.com/repos/ergebnis/agent-detector/zipball/b575df5338fa3208485e4ed169660a8a9388194c]]></url>
+          <comment><![CDATA[dist reference: b575df5338fa3208485e4ed169660a8a9388194c]]></comment>
         </reference>
         <reference type="vcs">
           <url><![CDATA[https://github.com/ergebnis/agent-detector.git]]></url>
-          <comment><![CDATA[source reference: ae2169d42024c6009abd0bb0aec5cf46c902fb1d]]></comment>
+          <comment><![CDATA[source reference: b575df5338fa3208485e4ed169660a8a9388194c]]></comment>
         </reference>
         <reference type="website">
           <url><![CDATA[https://github.com/ergebnis/agent-detector]]></url>
@@ -334,8 +334,8 @@
         </reference>
       </externalReferences>
       <properties>
-        <property name="cdx:composer:package:distReference"><![CDATA[ae2169d42024c6009abd0bb0aec5cf46c902fb1d]]></property>
-        <property name="cdx:composer:package:sourceReference"><![CDATA[ae2169d42024c6009abd0bb0aec5cf46c902fb1d]]></property>
+        <property name="cdx:composer:package:distReference"><![CDATA[b575df5338fa3208485e4ed169660a8a9388194c]]></property>
+        <property name="cdx:composer:package:sourceReference"><![CDATA[b575df5338fa3208485e4ed169660a8a9388194c]]></property>
         <property name="cdx:composer:package:type"><![CDATA[library]]></property>
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
@@ -601,39 +601,39 @@
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
     </component>
-    <component type="library" bom-ref="nikic/php-parser-5.9.0.0">
+    <component type="library" bom-ref="nikic/php-parser-5.10.0.0">
       <author><![CDATA[Nikita Popov]]></author>
       <group><![CDATA[nikic]]></group>
       <name><![CDATA[php-parser]]></name>
-      <version><![CDATA[v5.9.0]]></version>
+      <version><![CDATA[v5.10.0]]></version>
       <description><![CDATA[A PHP parser written in PHP]]></description>
       <licenses>
         <license>
           <id><![CDATA[BSD-3-Clause]]></id>
         </license>
       </licenses>
-      <purl><![CDATA[pkg:composer/nikic/php-parser@v5.9.0]]></purl>
+      <purl><![CDATA[pkg:composer/nikic/php-parser@v5.10.0]]></purl>
       <externalReferences>
         <reference type="distribution">
-          <url><![CDATA[https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def]]></url>
-          <comment><![CDATA[dist reference: 9e33da9553fe7786f0962b35f4e4ecf01be89def]]></comment>
+          <url><![CDATA[https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7]]></url>
+          <comment><![CDATA[dist reference: 95d3450d7b8421795182fb4e310aa3c949423fa7]]></comment>
         </reference>
         <reference type="vcs">
           <url><![CDATA[https://github.com/nikic/PHP-Parser.git]]></url>
-          <comment><![CDATA[source reference: 9e33da9553fe7786f0962b35f4e4ecf01be89def]]></comment>
+          <comment><![CDATA[source reference: 95d3450d7b8421795182fb4e310aa3c949423fa7]]></comment>
         </reference>
         <reference type="issue-tracker">
           <url><![CDATA[https://github.com/nikic/PHP-Parser/issues]]></url>
           <comment><![CDATA[as detected from Composer manifest 'support.issues']]></comment>
         </reference>
         <reference type="vcs">
-          <url><![CDATA[https://github.com/nikic/PHP-Parser/tree/v5.9.0]]></url>
+          <url><![CDATA[https://github.com/nikic/PHP-Parser/tree/v5.10.0]]></url>
           <comment><![CDATA[as detected from Composer manifest 'support.source']]></comment>
         </reference>
       </externalReferences>
       <properties>
-        <property name="cdx:composer:package:distReference"><![CDATA[9e33da9553fe7786f0962b35f4e4ecf01be89def]]></property>
-        <property name="cdx:composer:package:sourceReference"><![CDATA[9e33da9553fe7786f0962b35f4e4ecf01be89def]]></property>
+        <property name="cdx:composer:package:distReference"><![CDATA[95d3450d7b8421795182fb4e310aa3c949423fa7]]></property>
+        <property name="cdx:composer:package:sourceReference"><![CDATA[95d3450d7b8421795182fb4e310aa3c949423fa7]]></property>
         <property name="cdx:composer:package:type"><![CDATA[library]]></property>
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
@@ -1067,38 +1067,38 @@
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
     </component>
-    <component type="library" bom-ref="phpstan/phpdoc-parser-2.4.1.0">
+    <component type="library" bom-ref="phpstan/phpdoc-parser-2.5.1.0">
       <group><![CDATA[phpstan]]></group>
       <name><![CDATA[phpdoc-parser]]></name>
-      <version><![CDATA[2.4.1]]></version>
+      <version><![CDATA[2.5.1]]></version>
       <description><![CDATA[PHPDoc parser with support for nullable, intersection and generic types]]></description>
       <licenses>
         <license>
           <id><![CDATA[MIT]]></id>
         </license>
       </licenses>
-      <purl><![CDATA[pkg:composer/phpstan/phpdoc-parser@2.4.1]]></purl>
+      <purl><![CDATA[pkg:composer/phpstan/phpdoc-parser@2.5.1]]></purl>
       <externalReferences>
         <reference type="distribution">
-          <url><![CDATA[https://api.github.com/repos/phpstan/phpdoc-parser/zipball/af8e840551031d254cfdb3a18a62c3470a309c10]]></url>
-          <comment><![CDATA[dist reference: af8e840551031d254cfdb3a18a62c3470a309c10]]></comment>
+          <url><![CDATA[https://api.github.com/repos/phpstan/phpdoc-parser/zipball/839c252522bb9d2be16ce89d99487d2a75eadc8e]]></url>
+          <comment><![CDATA[dist reference: 839c252522bb9d2be16ce89d99487d2a75eadc8e]]></comment>
         </reference>
         <reference type="vcs">
           <url><![CDATA[https://github.com/phpstan/phpdoc-parser.git]]></url>
-          <comment><![CDATA[source reference: af8e840551031d254cfdb3a18a62c3470a309c10]]></comment>
+          <comment><![CDATA[source reference: 839c252522bb9d2be16ce89d99487d2a75eadc8e]]></comment>
         </reference>
         <reference type="issue-tracker">
           <url><![CDATA[https://github.com/phpstan/phpdoc-parser/issues]]></url>
           <comment><![CDATA[as detected from Composer manifest 'support.issues']]></comment>
         </reference>
         <reference type="vcs">
-          <url><![CDATA[https://github.com/phpstan/phpdoc-parser/tree/2.4.1]]></url>
+          <url><![CDATA[https://github.com/phpstan/phpdoc-parser/tree/2.5.1]]></url>
           <comment><![CDATA[as detected from Composer manifest 'support.source']]></comment>
         </reference>
       </externalReferences>
       <properties>
-        <property name="cdx:composer:package:distReference"><![CDATA[af8e840551031d254cfdb3a18a62c3470a309c10]]></property>
-        <property name="cdx:composer:package:sourceReference"><![CDATA[af8e840551031d254cfdb3a18a62c3470a309c10]]></property>
+        <property name="cdx:composer:package:distReference"><![CDATA[839c252522bb9d2be16ce89d99487d2a75eadc8e]]></property>
+        <property name="cdx:composer:package:sourceReference"><![CDATA[839c252522bb9d2be16ce89d99487d2a75eadc8e]]></property>
         <property name="cdx:composer:package:type"><![CDATA[library]]></property>
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
@@ -2408,26 +2408,26 @@
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
     </component>
-    <component type="library" bom-ref="spatie/color-2.1.0.0">
+    <component type="library" bom-ref="spatie/color-2.1.1.0">
       <author><![CDATA[Sebastian De Deyne]]></author>
       <group><![CDATA[spatie]]></group>
       <name><![CDATA[color]]></name>
-      <version><![CDATA[2.1.0]]></version>
+      <version><![CDATA[2.1.1]]></version>
       <description><![CDATA[A little library to handle color conversions]]></description>
       <licenses>
         <license>
           <id><![CDATA[MIT]]></id>
         </license>
       </licenses>
-      <purl><![CDATA[pkg:composer/spatie/color@2.1.0]]></purl>
+      <purl><![CDATA[pkg:composer/spatie/color@2.1.1]]></purl>
       <externalReferences>
         <reference type="distribution">
-          <url><![CDATA[https://api.github.com/repos/spatie/color/zipball/bcfe1840e32af163555a832dc6225f766a05f710]]></url>
-          <comment><![CDATA[dist reference: bcfe1840e32af163555a832dc6225f766a05f710]]></comment>
+          <url><![CDATA[https://api.github.com/repos/spatie/color/zipball/3089e128141a75366d6790e358dff55b68126c53]]></url>
+          <comment><![CDATA[dist reference: 3089e128141a75366d6790e358dff55b68126c53]]></comment>
         </reference>
         <reference type="vcs">
           <url><![CDATA[https://github.com/spatie/color.git]]></url>
-          <comment><![CDATA[source reference: bcfe1840e32af163555a832dc6225f766a05f710]]></comment>
+          <comment><![CDATA[source reference: 3089e128141a75366d6790e358dff55b68126c53]]></comment>
         </reference>
         <reference type="website">
           <url><![CDATA[https://github.com/spatie/color]]></url>
@@ -2438,13 +2438,13 @@
           <comment><![CDATA[as detected from Composer manifest 'support.issues']]></comment>
         </reference>
         <reference type="vcs">
-          <url><![CDATA[https://github.com/spatie/color/tree/2.1.0]]></url>
+          <url><![CDATA[https://github.com/spatie/color/tree/2.1.1]]></url>
           <comment><![CDATA[as detected from Composer manifest 'support.source']]></comment>
         </reference>
       </externalReferences>
       <properties>
-        <property name="cdx:composer:package:distReference"><![CDATA[bcfe1840e32af163555a832dc6225f766a05f710]]></property>
-        <property name="cdx:composer:package:sourceReference"><![CDATA[bcfe1840e32af163555a832dc6225f766a05f710]]></property>
+        <property name="cdx:composer:package:distReference"><![CDATA[3089e128141a75366d6790e358dff55b68126c53]]></property>
+        <property name="cdx:composer:package:sourceReference"><![CDATA[3089e128141a75366d6790e358dff55b68126c53]]></property>
         <property name="cdx:composer:package:type"><![CDATA[library]]></property>
       </properties>
     </component>
@@ -2484,39 +2484,39 @@
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
     </component>
-    <component type="library" bom-ref="symfony/console-7.4.23.0">
+    <component type="library" bom-ref="symfony/console-7.4.24.0">
       <author><![CDATA[Fabien Potencier, Symfony Community]]></author>
       <group><![CDATA[symfony]]></group>
       <name><![CDATA[console]]></name>
-      <version><![CDATA[v7.4.23]]></version>
+      <version><![CDATA[v7.4.24]]></version>
       <description><![CDATA[Eases the creation of beautiful and testable command line interfaces]]></description>
       <licenses>
         <license>
           <id><![CDATA[MIT]]></id>
         </license>
       </licenses>
-      <purl><![CDATA[pkg:composer/symfony/console@v7.4.23]]></purl>
+      <purl><![CDATA[pkg:composer/symfony/console@v7.4.24]]></purl>
       <externalReferences>
         <reference type="distribution">
-          <url><![CDATA[https://api.github.com/repos/symfony/console/zipball/81957c2440c05c962fe8291f318de6e85f8db330]]></url>
-          <comment><![CDATA[dist reference: 81957c2440c05c962fe8291f318de6e85f8db330]]></comment>
+          <url><![CDATA[https://api.github.com/repos/symfony/console/zipball/542ec4ffb13541c31917ba720a2204f23c8e8d08]]></url>
+          <comment><![CDATA[dist reference: 542ec4ffb13541c31917ba720a2204f23c8e8d08]]></comment>
         </reference>
         <reference type="vcs">
           <url><![CDATA[https://github.com/symfony/console.git]]></url>
-          <comment><![CDATA[source reference: 81957c2440c05c962fe8291f318de6e85f8db330]]></comment>
+          <comment><![CDATA[source reference: 542ec4ffb13541c31917ba720a2204f23c8e8d08]]></comment>
         </reference>
         <reference type="website">
           <url><![CDATA[https://symfony.com]]></url>
           <comment><![CDATA[as detected from Composer manifest 'homepage']]></comment>
         </reference>
         <reference type="vcs">
-          <url><![CDATA[https://github.com/symfony/console/tree/v7.4.23]]></url>
+          <url><![CDATA[https://github.com/symfony/console/tree/v7.4.24]]></url>
           <comment><![CDATA[as detected from Composer manifest 'support.source']]></comment>
         </reference>
       </externalReferences>
       <properties>
-        <property name="cdx:composer:package:distReference"><![CDATA[81957c2440c05c962fe8291f318de6e85f8db330]]></property>
-        <property name="cdx:composer:package:sourceReference"><![CDATA[81957c2440c05c962fe8291f318de6e85f8db330]]></property>
+        <property name="cdx:composer:package:distReference"><![CDATA[542ec4ffb13541c31917ba720a2204f23c8e8d08]]></property>
+        <property name="cdx:composer:package:sourceReference"><![CDATA[542ec4ffb13541c31917ba720a2204f23c8e8d08]]></property>
         <property name="cdx:composer:package:type"><![CDATA[library]]></property>
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
@@ -2631,76 +2631,76 @@
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
     </component>
-    <component type="library" bom-ref="symfony/filesystem-7.4.23.0">
+    <component type="library" bom-ref="symfony/filesystem-7.4.25.0">
       <author><![CDATA[Fabien Potencier, Symfony Community]]></author>
       <group><![CDATA[symfony]]></group>
       <name><![CDATA[filesystem]]></name>
-      <version><![CDATA[v7.4.23]]></version>
+      <version><![CDATA[v7.4.25]]></version>
       <description><![CDATA[Provides basic utilities for the filesystem]]></description>
       <licenses>
         <license>
           <id><![CDATA[MIT]]></id>
         </license>
       </licenses>
-      <purl><![CDATA[pkg:composer/symfony/filesystem@v7.4.23]]></purl>
+      <purl><![CDATA[pkg:composer/symfony/filesystem@v7.4.25]]></purl>
       <externalReferences>
         <reference type="distribution">
-          <url><![CDATA[https://api.github.com/repos/symfony/filesystem/zipball/53d609da66578dad5a39fe290e8f924ec8f05e93]]></url>
-          <comment><![CDATA[dist reference: 53d609da66578dad5a39fe290e8f924ec8f05e93]]></comment>
+          <url><![CDATA[https://api.github.com/repos/symfony/filesystem/zipball/c6adf2262feb9e08ba64632d2703987c24555e0d]]></url>
+          <comment><![CDATA[dist reference: c6adf2262feb9e08ba64632d2703987c24555e0d]]></comment>
         </reference>
         <reference type="vcs">
           <url><![CDATA[https://github.com/symfony/filesystem.git]]></url>
-          <comment><![CDATA[source reference: 53d609da66578dad5a39fe290e8f924ec8f05e93]]></comment>
+          <comment><![CDATA[source reference: c6adf2262feb9e08ba64632d2703987c24555e0d]]></comment>
         </reference>
         <reference type="website">
           <url><![CDATA[https://symfony.com]]></url>
           <comment><![CDATA[as detected from Composer manifest 'homepage']]></comment>
         </reference>
         <reference type="vcs">
-          <url><![CDATA[https://github.com/symfony/filesystem/tree/v7.4.23]]></url>
+          <url><![CDATA[https://github.com/symfony/filesystem/tree/v7.4.25]]></url>
           <comment><![CDATA[as detected from Composer manifest 'support.source']]></comment>
         </reference>
       </externalReferences>
       <properties>
-        <property name="cdx:composer:package:distReference"><![CDATA[53d609da66578dad5a39fe290e8f924ec8f05e93]]></property>
-        <property name="cdx:composer:package:sourceReference"><![CDATA[53d609da66578dad5a39fe290e8f924ec8f05e93]]></property>
+        <property name="cdx:composer:package:distReference"><![CDATA[c6adf2262feb9e08ba64632d2703987c24555e0d]]></property>
+        <property name="cdx:composer:package:sourceReference"><![CDATA[c6adf2262feb9e08ba64632d2703987c24555e0d]]></property>
         <property name="cdx:composer:package:type"><![CDATA[library]]></property>
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
     </component>
-    <component type="library" bom-ref="symfony/finder-7.4.23.0">
+    <component type="library" bom-ref="symfony/finder-7.4.25.0">
       <author><![CDATA[Fabien Potencier, Symfony Community]]></author>
       <group><![CDATA[symfony]]></group>
       <name><![CDATA[finder]]></name>
-      <version><![CDATA[v7.4.23]]></version>
+      <version><![CDATA[v7.4.25]]></version>
       <description><![CDATA[Finds files and directories via an intuitive fluent interface]]></description>
       <licenses>
         <license>
           <id><![CDATA[MIT]]></id>
         </license>
       </licenses>
-      <purl><![CDATA[pkg:composer/symfony/finder@v7.4.23]]></purl>
+      <purl><![CDATA[pkg:composer/symfony/finder@v7.4.25]]></purl>
       <externalReferences>
         <reference type="distribution">
-          <url><![CDATA[https://api.github.com/repos/symfony/finder/zipball/c723f990aefe8c1053b18374faf4231eba84f518]]></url>
-          <comment><![CDATA[dist reference: c723f990aefe8c1053b18374faf4231eba84f518]]></comment>
+          <url><![CDATA[https://api.github.com/repos/symfony/finder/zipball/9e170627d10f300da6854be9efbfe3040f17716e]]></url>
+          <comment><![CDATA[dist reference: 9e170627d10f300da6854be9efbfe3040f17716e]]></comment>
         </reference>
         <reference type="vcs">
           <url><![CDATA[https://github.com/symfony/finder.git]]></url>
-          <comment><![CDATA[source reference: c723f990aefe8c1053b18374faf4231eba84f518]]></comment>
+          <comment><![CDATA[source reference: 9e170627d10f300da6854be9efbfe3040f17716e]]></comment>
         </reference>
         <reference type="website">
           <url><![CDATA[https://symfony.com]]></url>
           <comment><![CDATA[as detected from Composer manifest 'homepage']]></comment>
         </reference>
         <reference type="vcs">
-          <url><![CDATA[https://github.com/symfony/finder/tree/v7.4.23]]></url>
+          <url><![CDATA[https://github.com/symfony/finder/tree/v7.4.25]]></url>
           <comment><![CDATA[as detected from Composer manifest 'support.source']]></comment>
         </reference>
       </externalReferences>
       <properties>
-        <property name="cdx:composer:package:distReference"><![CDATA[c723f990aefe8c1053b18374faf4231eba84f518]]></property>
-        <property name="cdx:composer:package:sourceReference"><![CDATA[c723f990aefe8c1053b18374faf4231eba84f518]]></property>
+        <property name="cdx:composer:package:distReference"><![CDATA[9e170627d10f300da6854be9efbfe3040f17716e]]></property>
+        <property name="cdx:composer:package:sourceReference"><![CDATA[9e170627d10f300da6854be9efbfe3040f17716e]]></property>
         <property name="cdx:composer:package:type"><![CDATA[library]]></property>
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
@@ -3001,39 +3001,39 @@
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
     </component>
-    <component type="library" bom-ref="symfony/process-7.4.22.0">
+    <component type="library" bom-ref="symfony/process-7.4.24.0">
       <author><![CDATA[Fabien Potencier, Symfony Community]]></author>
       <group><![CDATA[symfony]]></group>
       <name><![CDATA[process]]></name>
-      <version><![CDATA[v7.4.22]]></version>
+      <version><![CDATA[v7.4.24]]></version>
       <description><![CDATA[Executes commands in sub-processes]]></description>
       <licenses>
         <license>
           <id><![CDATA[MIT]]></id>
         </license>
       </licenses>
-      <purl><![CDATA[pkg:composer/symfony/process@v7.4.22]]></purl>
+      <purl><![CDATA[pkg:composer/symfony/process@v7.4.24]]></purl>
       <externalReferences>
         <reference type="distribution">
-          <url><![CDATA[https://api.github.com/repos/symfony/process/zipball/a5a6912edbbfc4c98cd080bc4bbe37c8e7eeb20a]]></url>
-          <comment><![CDATA[dist reference: a5a6912edbbfc4c98cd080bc4bbe37c8e7eeb20a]]></comment>
+          <url><![CDATA[https://api.github.com/repos/symfony/process/zipball/e88ac51768062ad548bf2f900c52231e7e83e475]]></url>
+          <comment><![CDATA[dist reference: e88ac51768062ad548bf2f900c52231e7e83e475]]></comment>
         </reference>
         <reference type="vcs">
           <url><![CDATA[https://github.com/symfony/process.git]]></url>
-          <comment><![CDATA[source reference: a5a6912edbbfc4c98cd080bc4bbe37c8e7eeb20a]]></comment>
+          <comment><![CDATA[source reference: e88ac51768062ad548bf2f900c52231e7e83e475]]></comment>
         </reference>
         <reference type="website">
           <url><![CDATA[https://symfony.com]]></url>
           <comment><![CDATA[as detected from Composer manifest 'homepage']]></comment>
         </reference>
         <reference type="vcs">
-          <url><![CDATA[https://github.com/symfony/process/tree/v7.4.22]]></url>
+          <url><![CDATA[https://github.com/symfony/process/tree/v7.4.24]]></url>
           <comment><![CDATA[as detected from Composer manifest 'support.source']]></comment>
         </reference>
       </externalReferences>
       <properties>
-        <property name="cdx:composer:package:distReference"><![CDATA[a5a6912edbbfc4c98cd080bc4bbe37c8e7eeb20a]]></property>
-        <property name="cdx:composer:package:sourceReference"><![CDATA[a5a6912edbbfc4c98cd080bc4bbe37c8e7eeb20a]]></property>
+        <property name="cdx:composer:package:distReference"><![CDATA[e88ac51768062ad548bf2f900c52231e7e83e475]]></property>
+        <property name="cdx:composer:package:sourceReference"><![CDATA[e88ac51768062ad548bf2f900c52231e7e83e475]]></property>
         <property name="cdx:composer:package:type"><![CDATA[library]]></property>
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
@@ -3075,76 +3075,76 @@
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
     </component>
-    <component type="library" bom-ref="symfony/stopwatch-7.4.8.0">
+    <component type="library" bom-ref="symfony/stopwatch-7.4.25.0">
       <author><![CDATA[Fabien Potencier, Symfony Community]]></author>
       <group><![CDATA[symfony]]></group>
       <name><![CDATA[stopwatch]]></name>
-      <version><![CDATA[v7.4.8]]></version>
+      <version><![CDATA[v7.4.25]]></version>
       <description><![CDATA[Provides a way to profile code]]></description>
       <licenses>
         <license>
           <id><![CDATA[MIT]]></id>
         </license>
       </licenses>
-      <purl><![CDATA[pkg:composer/symfony/stopwatch@v7.4.8]]></purl>
+      <purl><![CDATA[pkg:composer/symfony/stopwatch@v7.4.25]]></purl>
       <externalReferences>
         <reference type="distribution">
-          <url><![CDATA[https://api.github.com/repos/symfony/stopwatch/zipball/70a852d72fec4d51efb1f48dcd968efcaf5ccb89]]></url>
-          <comment><![CDATA[dist reference: 70a852d72fec4d51efb1f48dcd968efcaf5ccb89]]></comment>
+          <url><![CDATA[https://api.github.com/repos/symfony/stopwatch/zipball/206e421a5e353b3bdf78b1b88b9225b3017f3f1c]]></url>
+          <comment><![CDATA[dist reference: 206e421a5e353b3bdf78b1b88b9225b3017f3f1c]]></comment>
         </reference>
         <reference type="vcs">
           <url><![CDATA[https://github.com/symfony/stopwatch.git]]></url>
-          <comment><![CDATA[source reference: 70a852d72fec4d51efb1f48dcd968efcaf5ccb89]]></comment>
+          <comment><![CDATA[source reference: 206e421a5e353b3bdf78b1b88b9225b3017f3f1c]]></comment>
         </reference>
         <reference type="website">
           <url><![CDATA[https://symfony.com]]></url>
           <comment><![CDATA[as detected from Composer manifest 'homepage']]></comment>
         </reference>
         <reference type="vcs">
-          <url><![CDATA[https://github.com/symfony/stopwatch/tree/v7.4.8]]></url>
+          <url><![CDATA[https://github.com/symfony/stopwatch/tree/v7.4.25]]></url>
           <comment><![CDATA[as detected from Composer manifest 'support.source']]></comment>
         </reference>
       </externalReferences>
       <properties>
-        <property name="cdx:composer:package:distReference"><![CDATA[70a852d72fec4d51efb1f48dcd968efcaf5ccb89]]></property>
-        <property name="cdx:composer:package:sourceReference"><![CDATA[70a852d72fec4d51efb1f48dcd968efcaf5ccb89]]></property>
+        <property name="cdx:composer:package:distReference"><![CDATA[206e421a5e353b3bdf78b1b88b9225b3017f3f1c]]></property>
+        <property name="cdx:composer:package:sourceReference"><![CDATA[206e421a5e353b3bdf78b1b88b9225b3017f3f1c]]></property>
         <property name="cdx:composer:package:type"><![CDATA[library]]></property>
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
     </component>
-    <component type="library" bom-ref="symfony/string-7.4.22.0">
+    <component type="library" bom-ref="symfony/string-7.4.25.0">
       <author><![CDATA[Nicolas Grekas, Symfony Community]]></author>
       <group><![CDATA[symfony]]></group>
       <name><![CDATA[string]]></name>
-      <version><![CDATA[v7.4.22]]></version>
+      <version><![CDATA[v7.4.25]]></version>
       <description><![CDATA[Provides an object-oriented API to strings and deals with bytes, UTF-8 code points and grapheme clusters in a unified way]]></description>
       <licenses>
         <license>
           <id><![CDATA[MIT]]></id>
         </license>
       </licenses>
-      <purl><![CDATA[pkg:composer/symfony/string@v7.4.22]]></purl>
+      <purl><![CDATA[pkg:composer/symfony/string@v7.4.25]]></purl>
       <externalReferences>
         <reference type="distribution">
-          <url><![CDATA[https://api.github.com/repos/symfony/string/zipball/8dff7da3a56638f1d189c5368183294102de4ced]]></url>
-          <comment><![CDATA[dist reference: 8dff7da3a56638f1d189c5368183294102de4ced]]></comment>
+          <url><![CDATA[https://api.github.com/repos/symfony/string/zipball/93c0ef02c1548d3b9498e8c4cc92f77106ca5d46]]></url>
+          <comment><![CDATA[dist reference: 93c0ef02c1548d3b9498e8c4cc92f77106ca5d46]]></comment>
         </reference>
         <reference type="vcs">
           <url><![CDATA[https://github.com/symfony/string.git]]></url>
-          <comment><![CDATA[source reference: 8dff7da3a56638f1d189c5368183294102de4ced]]></comment>
+          <comment><![CDATA[source reference: 93c0ef02c1548d3b9498e8c4cc92f77106ca5d46]]></comment>
         </reference>
         <reference type="website">
           <url><![CDATA[https://symfony.com]]></url>
           <comment><![CDATA[as detected from Composer manifest 'homepage']]></comment>
         </reference>
         <reference type="vcs">
-          <url><![CDATA[https://github.com/symfony/string/tree/v7.4.22]]></url>
+          <url><![CDATA[https://github.com/symfony/string/tree/v7.4.25]]></url>
           <comment><![CDATA[as detected from Composer manifest 'support.source']]></comment>
         </reference>
       </externalReferences>
       <properties>
-        <property name="cdx:composer:package:distReference"><![CDATA[8dff7da3a56638f1d189c5368183294102de4ced]]></property>
-        <property name="cdx:composer:package:sourceReference"><![CDATA[8dff7da3a56638f1d189c5368183294102de4ced]]></property>
+        <property name="cdx:composer:package:distReference"><![CDATA[93c0ef02c1548d3b9498e8c4cc92f77106ca5d46]]></property>
+        <property name="cdx:composer:package:sourceReference"><![CDATA[93c0ef02c1548d3b9498e8c4cc92f77106ca5d46]]></property>
         <property name="cdx:composer:package:type"><![CDATA[library]]></property>
         <property name="cdx:composer:package:isDevRequirement"><![CDATA[true]]></property>
       </properties>
@@ -3270,20 +3270,20 @@
       <dependency ref="phpunit/php-timer-8.0.0.0"/>
       <dependency ref="phpunit/phpunit-12.5.33.0"/>
       <dependency ref="sebastian/environment-8.1.2.0"/>
-      <dependency ref="symfony/console-7.4.23.0"/>
-      <dependency ref="symfony/process-7.4.22.0"/>
+      <dependency ref="symfony/console-7.4.24.0"/>
+      <dependency ref="symfony/process-7.4.24.0"/>
     </dependency>
     <dependency ref="clue/ndjson-react-1.3.0.0">
       <dependency ref="react/stream-1.4.0.0"/>
     </dependency>
     <dependency ref="composer/pcre-3.4.0.0"/>
     <dependency ref="composer/semver-3.6.0.0"/>
-    <dependency ref="composer/xdebug-handler-3.0.5.0">
+    <dependency ref="composer/xdebug-handler-3.1.0.0">
       <dependency ref="composer/pcre-3.4.0.0"/>
       <dependency ref="psr/log-3.0.2.0"/>
     </dependency>
     <dependency ref="doctrine/deprecations-1.2.0.0"/>
-    <dependency ref="ergebnis/agent-detector-2.1.0.0"/>
+    <dependency ref="ergebnis/agent-detector-2.2.0.0"/>
     <dependency ref="evenement/evenement-3.0.2.0"/>
     <dependency ref="fakerphp/faker-1.24.1.0">
       <dependency ref="psr/container-2.0.2.0"/>
@@ -3296,40 +3296,40 @@
     <dependency ref="friendsofphp/php-cs-fixer-3.95.32.0">
       <dependency ref="clue/ndjson-react-1.3.0.0"/>
       <dependency ref="composer/semver-3.6.0.0"/>
-      <dependency ref="composer/xdebug-handler-3.0.5.0"/>
-      <dependency ref="ergebnis/agent-detector-2.1.0.0"/>
+      <dependency ref="composer/xdebug-handler-3.1.0.0"/>
+      <dependency ref="ergebnis/agent-detector-2.2.0.0"/>
       <dependency ref="fidry/cpu-core-counter-1.4.1.0"/>
       <dependency ref="react/child-process-0.6.7.0"/>
       <dependency ref="react/event-loop-1.6.0.0"/>
       <dependency ref="react/socket-1.17.0.0"/>
       <dependency ref="react/stream-1.4.0.0"/>
       <dependency ref="sebastian/diff-7.0.1.0"/>
-      <dependency ref="symfony/console-7.4.23.0"/>
+      <dependency ref="symfony/console-7.4.24.0"/>
       <dependency ref="symfony/event-dispatcher-7.4.17.0"/>
-      <dependency ref="symfony/filesystem-7.4.23.0"/>
-      <dependency ref="symfony/finder-7.4.23.0"/>
+      <dependency ref="symfony/filesystem-7.4.25.0"/>
+      <dependency ref="symfony/finder-7.4.25.0"/>
       <dependency ref="symfony/options-resolver-7.4.22.0"/>
       <dependency ref="symfony/polyfill-mbstring-1.43.3.0"/>
       <dependency ref="symfony/polyfill-php80-1.43.0.0"/>
       <dependency ref="symfony/polyfill-php81-1.38.1.0"/>
       <dependency ref="symfony/polyfill-php84-1.43.0.0"/>
-      <dependency ref="symfony/process-7.4.22.0"/>
-      <dependency ref="symfony/stopwatch-7.4.8.0"/>
+      <dependency ref="symfony/process-7.4.24.0"/>
+      <dependency ref="symfony/stopwatch-7.4.25.0"/>
     </dependency>
     <dependency ref="jean85/pretty-package-versions-2.1.1.0"/>
     <dependency ref="myclabs/deep-copy-1.14.0.0"/>
-    <dependency ref="nikic/php-parser-5.9.0.0"/>
+    <dependency ref="nikic/php-parser-5.10.0.0"/>
     <dependency ref="nunomaduro/collision-8.9.6.0">
       <dependency ref="filp/whoops-2.19.3.0"/>
       <dependency ref="nunomaduro/termwind-2.4.1.0"/>
-      <dependency ref="symfony/console-7.4.23.0"/>
+      <dependency ref="symfony/console-7.4.24.0"/>
     </dependency>
     <dependency ref="nunomaduro/termwind-2.4.1.0">
-      <dependency ref="symfony/console-7.4.23.0"/>
+      <dependency ref="symfony/console-7.4.24.0"/>
     </dependency>
     <dependency ref="pestphp/pest-4.7.8.0">
       <dependency ref="brianium/paratest-7.20.0.0"/>
-      <dependency ref="composer/xdebug-handler-3.0.5.0"/>
+      <dependency ref="composer/xdebug-handler-3.1.0.0"/>
       <dependency ref="nunomaduro/collision-8.9.6.0"/>
       <dependency ref="nunomaduro/termwind-2.4.1.0"/>
       <dependency ref="pestphp/pest-plugin-4.0.0.0"/>
@@ -3337,7 +3337,7 @@
       <dependency ref="pestphp/pest-plugin-mutate-4.0.1.0"/>
       <dependency ref="pestphp/pest-plugin-profanity-4.2.1.0"/>
       <dependency ref="phpunit/phpunit-12.5.33.0"/>
-      <dependency ref="symfony/process-7.4.22.0"/>
+      <dependency ref="symfony/process-7.4.24.0"/>
     </dependency>
     <dependency ref="pestphp/pest-plugin-4.0.0.0"/>
     <dependency ref="pestphp/pest-plugin-arch-4.0.2.0">
@@ -3345,7 +3345,7 @@
       <dependency ref="ta-tikoma/phpunit-architecture-test-0.8.7.0"/>
     </dependency>
     <dependency ref="pestphp/pest-plugin-mutate-4.0.1.0">
-      <dependency ref="nikic/php-parser-5.9.0.0"/>
+      <dependency ref="nikic/php-parser-5.10.0.0"/>
       <dependency ref="pestphp/pest-plugin-4.0.0.0"/>
       <dependency ref="psr/simple-cache-3.0.0.0"/>
     </dependency>
@@ -3361,18 +3361,18 @@
       <dependency ref="doctrine/deprecations-1.2.0.0"/>
       <dependency ref="phpdocumentor/reflection-common-2.2.1.0"/>
       <dependency ref="phpdocumentor/type-resolver-2.1.0.0"/>
-      <dependency ref="phpstan/phpdoc-parser-2.4.1.0"/>
+      <dependency ref="phpstan/phpdoc-parser-2.5.1.0"/>
       <dependency ref="webmozart/assert-2.5.1.0"/>
     </dependency>
     <dependency ref="phpdocumentor/type-resolver-2.1.0.0">
       <dependency ref="doctrine/deprecations-1.2.0.0"/>
       <dependency ref="phpdocumentor/reflection-common-2.2.1.0"/>
-      <dependency ref="phpstan/phpdoc-parser-2.4.1.0"/>
+      <dependency ref="phpstan/phpdoc-parser-2.5.1.0"/>
     </dependency>
-    <dependency ref="phpstan/phpdoc-parser-2.4.1.0"/>
+    <dependency ref="phpstan/phpdoc-parser-2.5.1.0"/>
     <dependency ref="phpstan/phpstan-2.3.7.0"/>
     <dependency ref="phpunit/php-code-coverage-12.5.8.0">
-      <dependency ref="nikic/php-parser-5.9.0.0"/>
+      <dependency ref="nikic/php-parser-5.10.0.0"/>
       <dependency ref="phpunit/php-text-template-5.0.1.0"/>
       <dependency ref="sebastian/complexity-5.0.0.0"/>
       <dependency ref="sebastian/environment-8.1.2.0"/>
@@ -3441,7 +3441,7 @@
       <dependency ref="sebastian/exporter-7.0.3.0"/>
     </dependency>
     <dependency ref="sebastian/complexity-5.0.0.0">
-      <dependency ref="nikic/php-parser-5.9.0.0"/>
+      <dependency ref="nikic/php-parser-5.10.0.0"/>
     </dependency>
     <dependency ref="sebastian/diff-7.0.1.0"/>
     <dependency ref="sebastian/environment-8.1.2.0"/>
@@ -3453,7 +3453,7 @@
       <dependency ref="sebastian/recursion-context-7.0.1.0"/>
     </dependency>
     <dependency ref="sebastian/lines-of-code-4.0.1.0">
-      <dependency ref="nikic/php-parser-5.9.0.0"/>
+      <dependency ref="nikic/php-parser-5.10.0.0"/>
     </dependency>
     <dependency ref="sebastian/object-enumerator-7.0.0.0">
       <dependency ref="sebastian/object-reflector-5.0.0.0"/>
@@ -3463,13 +3463,13 @@
     <dependency ref="sebastian/recursion-context-7.0.1.0"/>
     <dependency ref="sebastian/type-6.0.4.0"/>
     <dependency ref="sebastian/version-6.0.2.0"/>
-    <dependency ref="spatie/color-2.1.0.0"/>
+    <dependency ref="spatie/color-2.1.1.0"/>
     <dependency ref="staabm/side-effects-detector-1.0.5.0"/>
-    <dependency ref="symfony/console-7.4.23.0">
+    <dependency ref="symfony/console-7.4.24.0">
       <dependency ref="symfony/deprecation-contracts-3.8.1.0"/>
       <dependency ref="symfony/polyfill-mbstring-1.43.3.0"/>
       <dependency ref="symfony/service-contracts-3.8.1.0"/>
-      <dependency ref="symfony/string-7.4.22.0"/>
+      <dependency ref="symfony/string-7.4.25.0"/>
     </dependency>
     <dependency ref="symfony/deprecation-contracts-3.8.1.0"/>
     <dependency ref="symfony/event-dispatcher-7.4.17.0">
@@ -3478,11 +3478,11 @@
     <dependency ref="symfony/event-dispatcher-contracts-3.8.1.0">
       <dependency ref="psr/event-dispatcher-1.0.0.0"/>
     </dependency>
-    <dependency ref="symfony/filesystem-7.4.23.0">
+    <dependency ref="symfony/filesystem-7.4.25.0">
       <dependency ref="symfony/polyfill-ctype-1.37.0.0"/>
       <dependency ref="symfony/polyfill-mbstring-1.43.3.0"/>
     </dependency>
-    <dependency ref="symfony/finder-7.4.23.0"/>
+    <dependency ref="symfony/finder-7.4.25.0"/>
     <dependency ref="symfony/options-resolver-7.4.22.0">
       <dependency ref="symfony/deprecation-contracts-3.8.1.0"/>
     </dependency>
@@ -3493,15 +3493,15 @@
     <dependency ref="symfony/polyfill-php80-1.43.0.0"/>
     <dependency ref="symfony/polyfill-php81-1.38.1.0"/>
     <dependency ref="symfony/polyfill-php84-1.43.0.0"/>
-    <dependency ref="symfony/process-7.4.22.0"/>
+    <dependency ref="symfony/process-7.4.24.0"/>
     <dependency ref="symfony/service-contracts-3.8.1.0">
       <dependency ref="psr/container-2.0.2.0"/>
       <dependency ref="symfony/deprecation-contracts-3.8.1.0"/>
     </dependency>
-    <dependency ref="symfony/stopwatch-7.4.8.0">
+    <dependency ref="symfony/stopwatch-7.4.25.0">
       <dependency ref="symfony/service-contracts-3.8.1.0"/>
     </dependency>
-    <dependency ref="symfony/string-7.4.22.0">
+    <dependency ref="symfony/string-7.4.25.0">
       <dependency ref="symfony/deprecation-contracts-3.8.1.0"/>
       <dependency ref="symfony/polyfill-ctype-1.37.0.0"/>
       <dependency ref="symfony/polyfill-intl-grapheme-1.43.3.0"/>
@@ -3509,16 +3509,16 @@
       <dependency ref="symfony/polyfill-mbstring-1.43.3.0"/>
     </dependency>
     <dependency ref="ta-tikoma/phpunit-architecture-test-0.8.7.0">
-      <dependency ref="nikic/php-parser-5.9.0.0"/>
+      <dependency ref="nikic/php-parser-5.10.0.0"/>
       <dependency ref="phpdocumentor/reflection-docblock-6.0.3.0"/>
       <dependency ref="phpunit/phpunit-12.5.33.0"/>
-      <dependency ref="symfony/finder-7.4.23.0"/>
+      <dependency ref="symfony/finder-7.4.25.0"/>
     </dependency>
     <dependency ref="theseer/tokenizer-2.0.1.0"/>
     <dependency ref="webmozart/assert-2.5.1.0"/>
     <dependency ref="niklasbr/quick-magick-dev-main">
       <dependency ref="fakerphp/faker-1.24.1.0"/>
-      <dependency ref="spatie/color-2.1.0.0"/>
+      <dependency ref="spatie/color-2.1.1.0"/>
       <dependency ref="pestphp/pest-4.7.8.0"/>
       <dependency ref="friendsofphp/php-cs-fixer-3.95.32.0"/>
       <dependency ref="phpstan/phpstan-2.3.7.0"/>
